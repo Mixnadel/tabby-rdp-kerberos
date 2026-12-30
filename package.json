@@ -1,0 +1,41 @@
+{
+  "name": "tabby-rdp-kerberos",
+  "version": "0.2.1",
+  "description": "RDP connections for Tabby with Kerberos NLA through FreeRDP 3 (no NTLM)",
+  "keywords": [
+    "tabby-plugin",
+    "tabby",
+    "rdp",
+    "remote-desktop",
+    "kerberos",
+    "freerdp"
+  ],
+  "author": "Mixnadel (https://github.com/Mixnadel)",
+  "license": "MIT",
+  "homepage": "https://github.com/Mixnadel/tabby-rdp-kerberos",
+  "main": "dist/index.js",
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "watch": "tsc -p tsconfig.json --watch",
+    "pack:plugin": "npm run build && npm pack"
+  },
+  "devDependencies": {
+    "@angular/core": "^15.2.10",
+    "@electron/remote": "^2.1.4",
+    "@types/node": "^22.20.8",
+    "rxjs": "7.8.2",
+    "tabby-core": "1.0.231-nightly.0",
+    "tabby-local": "1.0.231-nightly.0",
+    "tabby-settings": "^1.0.231-nightly.0",
+    "tabby-terminal": "1.0.231-nightly.0",
+    "typescript": "~5.9.3"
+  }
+}
