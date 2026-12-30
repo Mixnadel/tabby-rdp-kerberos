@@ -150,7 +150,7 @@ Categories=System;TerminalEmulator;
 
 ```sh
 mkdir -p ~/.config/tabby/plugins
-npm install --prefix ~/.config/tabby/plugins git+https://github.com/Mixnadel/tabby-rdp-kerberos.git
+npm install --prefix ~/.config/tabby/plugins --legacy-peer-deps git+https://github.com/Mixnadel/tabby-rdp-kerberos.git
 ```
 
 затем перезапустите Tabby.
@@ -162,7 +162,7 @@ npm install --prefix ~/.config/tabby/plugins git+https://github.com/Mixnadel/tab
 git clone https://github.com/Mixnadel/tabby-rdp-kerberos.git
 cd tabby-rdp-kerberos
 npm install --legacy-peer-deps && npm run build && npm pack
-npm install --prefix ~/.config/tabby/plugins ./tabby-rdp-kerberos-<version>.tgz
+npm install --prefix ~/.config/tabby/plugins --legacy-peer-deps ./tabby-rdp-kerberos-<version>.tgz
 ```
 
 Папка плагинов Tabby: `~/.config/tabby/plugins` (Linux), `~/Library/Application Support/tabby/plugins`
